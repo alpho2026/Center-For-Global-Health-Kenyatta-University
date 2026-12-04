@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Center for Global Health | Kenyatta University</title>
 
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Newsreader & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
+  <!-- Custom Tailwind Palette & Typography Configuration -->
   <script>
     tailwind.config = {
       theme: {
@@ -49,7 +53,7 @@
 
     /* Custom background image with semi-transparent overlay for text contrast */
     .bg-crumpled-world {
-      background-image: linear-gradient(rgba(250, 249, 246, 0.88), rgba(250, 249, 246, 0.88)), url('https://raw.githubusercontent.com/alpho2026/Center-For-Global-Health-Kenyatta-University/main/Background%20pic_Center.png');
+      background-image: linear-gradient(rgba(250, 249, 246, 0.88), rgba(250, 249, 246, 0.88)), url('https://raw.githubusercontent.com/alpho2026/Center-For-Global-Health-Kenyatta-University/main/Background%20pic_2026.png');
       background-size: cover;
       background-position: center;
       position: relative;
@@ -91,7 +95,7 @@
 </head>
 
 <body class="font-sans selection:bg-kuGreen selection:text-white">
-  <!-- Header logo artwork -->
+  <!-- Header Logo SVG Definition -->
   <svg class="hidden" aria-hidden="true">
     <defs>
       <g id="ku-globe-graphic">
@@ -144,6 +148,7 @@
     </defs>
   </svg>
 
+  <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
@@ -178,7 +183,7 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Hero Section with Background pic_2026.png -->
     <section class="relative bg-crumpled-world border-b border-stone-200/80 overflow-hidden">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
         <div class="max-w-4xl">
@@ -205,7 +210,7 @@
       </div>
     </section>
 
-    <!-- About the Center -->
+    <!-- 01: About the Center -->
     <section id="about" class="py-16 sm:py-24 bg-stoneBg border-b border-stone-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
@@ -253,7 +258,7 @@
       </div>
     </section>
 
-    <!-- Core pillars -->
+    <!-- 02: Core Pillars -->
     <section id="areas" class="py-16 sm:py-24 bg-white border-b border-stone-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-12 sm:mb-16">
@@ -271,6 +276,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Pillar I -->
           <div class="bg-stoneBg rounded-xl p-7 sm:p-8 border border-stone-200/90 flex flex-col justify-between hover:border-kuGreen/40 transition">
             <div>
               <div class="w-11 h-11 rounded-lg bg-kuGreen text-white flex items-center justify-center mb-6">
@@ -304,6 +310,7 @@
             </ul>
           </div>
 
+          <!-- Pillar II -->
           <div class="bg-stoneBg rounded-xl p-7 sm:p-8 border border-stone-200/90 flex flex-col justify-between hover:border-kuGreen/40 transition">
             <div>
               <div class="w-11 h-11 rounded-lg bg-kuGreen text-white flex items-center justify-center mb-6">
@@ -333,6 +340,7 @@
             </ul>
           </div>
 
+          <!-- Pillar III -->
           <div class="bg-stoneBg rounded-xl p-7 sm:p-8 border border-stone-200/90 flex flex-col justify-between hover:border-kuGreen/40 transition">
             <div>
               <div class="w-11 h-11 rounded-lg bg-kuGreen text-white flex items-center justify-center mb-6">
@@ -365,7 +373,7 @@
       </div>
     </section>
 
-    <!-- Current projects -->
+    <!-- 03: Current Projects -->
     <section id="projects" class="py-16 sm:py-24 bg-[#F7F9F8] border-b border-stone-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-10">
@@ -426,7 +434,7 @@
     </section>
   </main>
 
-  <!-- Contact and collaboration -->
+  <!-- 04: Contact & Collaborate Footer -->
   <footer id="contact" class="bg-kuGreen text-white">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-14 border-b border-white/15 items-start">
@@ -583,337 +591,164 @@
   <script>
     (function () {
       const panel = document.getElementById('cgh-chat-panel');
-      const headerEl = document.getElementById('cgh-chat-header');
       const toggleBtn = document.getElementById('cgh-chat-toggle');
       const closeBtn = document.getElementById('cgh-chat-close');
-      const messagesEl = document.getElementById('cgh-chat-messages');
-      const form = document.getElementById('cgh-chat-form');
-      const input = document.getElementById('cgh-chat-input');
+      const messagesContainer = document.getElementById('cgh-chat-messages');
+      const chatForm = document.getElementById('cgh-chat-form');
+      const chatInput = document.getElementById('cgh-chat-input');
       const chips = document.querySelectorAll('.cgh-chip');
 
-      // Safeguard: Remove any subtitle paragraph inside the chat header if present
-      if (headerEl) {
-        headerEl.querySelectorAll('p').forEach((el) => el.remove());
-      }
+      const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd_kbpFPyICaHTl3uoxJYADtP8eG5T0DhmjX3rDb7yFaMuVOQ/viewform';
 
-      const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd_kbpFPyICaHTl3uoxJYADtP8eG5T0DhmjX3rDb7yFaMuVOQ/viewform';
-      const CENTER_EMAIL = 'centerforglobalhealth@ku.ac.ke';
+      // Structured Knowledge Base for CGH-KU
+      const knowledgeBase = {
+        leadership: {
+          keywords: ['leader', 'leadership', 'director', 'co-director', 'who leads', 'head', 'governance', 'team', 'faculty'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Leadership &amp; Institutional Structure</p>
+            <p class="mb-2">The <strong>Center for Global Health at Kenyatta University (CGH-KU)</strong> is led by multidisciplinary Co-Directors bridging clinical medicine, public health, biomedical engineering, and health systems research.</p>
+            <p class="text-stone-600">Anchored within Kenyatta University in Nairobi, the Center operates across the School of Health Sciences and partners closely with <strong>Kenyatta University Teaching, Referral &amp; Research Hospital (KUTRRH)</strong>, county health departments, and international academic consortia.</p>
+          `
+        },
+        pillars: {
+          keywords: ['pillar', 'core', 'area', 'research', 'innovation', 'ncd', 'noncommunicable', 'maternal', 'infectious', 'ai', 'digital'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Three Core Pillars of CGH-KU</p>
+            <ul class="list-disc pl-4 space-y-1.5 text-stone-700">
+              <li><strong>Pillar I — Areas of Research:</strong> Noncommunicable diseases (NCDs), Maternal, newborn &amp; child health (MNCH), Infectious diseases, and Artificial Intelligence &amp; digital health.</li>
+              <li><strong>Pillar II — Innovation:</strong> Point-of-care ultrasound (POCUS), AI-assisted screening &amp; diagnostics, and context-appropriate digital health tools.</li>
+              <li><strong>Pillar III — Training &amp; Capacity Building:</strong> Hands-on ultrasound training, clinical &amp; research mentorship, and health workforce strengthening.</li>
+            </ul>
+          `
+        },
+        projects: {
+          keywords: ['project', 'portfolio', 'pocus', 'ultrasound', 'medmissions', 'pre-eclampsia', 'preeclampsia', 'obstetric', 'hiv', 'trauma', 'bright', 'kiambu'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Active Research &amp; Clinical Portfolio</p>
+            <ol class="list-decimal pl-4 space-y-1.5 text-stone-700">
+              <li><strong>Point-of-Care Ultrasound (MedMissions):</strong> Strengthening ultrasound training and frontline diagnostic capacity in low-resource settings.</li>
+              <li><strong>AI-Assisted Obstetric Ultrasound:</strong> A Nairobi study evaluating AI-enabled ultrasound for screening and early diagnosis of pre-eclampsia.</li>
+              <li><strong>Trauma Counselling for Youth Living with HIV:</strong> A BRIGHT Grant pilot testing a brief psychological intervention in Kiambu County, Kenya.</li>
+            </ol>
+          `
+        },
+        training: {
+          keywords: ['training', 'track', 'workshop', 'mentorship', 'capacity', 'course', 'student', 'clinician', 'workforce', 'kutrrh'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Training &amp; Capacity Building Tracks</p>
+            <p class="mb-1.5">CGH-KU equips clinicians, nurses, midwives, and early-career investigators through:</p>
+            <ul class="list-disc pl-4 space-y-1 text-stone-700">
+              <li><strong>Clinical POCUS Workshops:</strong> Competency-based obstetric and emergency point-of-care ultrasound training.</li>
+              <li><strong>AI &amp; Digital Health Literacy:</strong> Responsible deployment and validation of clinical decision-support tools.</li>
+              <li><strong>Research Mentorship:</strong> Grant writing, implementation science, and clinical trial mentorship across KU and KUTRRH.</li>
+            </ul>
+          `
+        },
+        stats: {
+          keywords: ['why', 'stat', 'impact', 'kenya', 'roadmap', 'vision', 'mission', 'advantage', 'about', 'who are you'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Why CGH-KU? Strategic Impact &amp; Roadmap</p>
+            <p class="mb-2">Located at one of East Africa's premier public universities in Nairobi, CGH-KU connects academic rigor directly to frontline care delivery.</p>
+            <ul class="list-disc pl-4 space-y-1 text-stone-700">
+              <li><strong>Translational Bridge:</strong> Direct clinical translation pathway with KUTRRH and county referral facilities.</li>
+              <li><strong>Equitable AI &amp; MedTech:</strong> Validating low-cost diagnostics specifically for African clinical contexts.</li>
+              <li><strong>2026+ Roadmap:</strong> Scaling regional POCUS hubs, multi-site AI maternal health trials, and youth mental health interventions.</li>
+            </ul>
+          `
+        },
+        collaborate: {
+          keywords: ['collaborat', 'partner', 'form', 'contact', 'email', 'join', 'register', 'interest', 'link', 'linkedin'],
+          response: `
+            <p class="font-semibold text-kuGreen mb-1.5">Partner &amp; Collaborate With Us</p>
+            <p class="mb-2">We welcome partnerships with universities, hospitals, county governments, NGOs, and global health funders.</p>
+            <p class="mb-2"><strong>Email:</strong> <a href="mailto:centerforglobalhealth@ku.ac.ke" class="text-kuAmber-hover underline font-medium">centerforglobalhealth@ku.ac.ke</a></p>
+            <a href="${FORM_URL}" target="_blank" rel="noopener noreferrer" class="inline-block bg-kuGreen text-white text-xs font-semibold px-3 py-2 rounded-lg hover:bg-kuGreen-dark transition">
+              Open Collaboration Interest Form →
+            </a>
+          `
+        }
+      };
 
-      // Interactive Collaboration Form State
-      let collabStep = 0; // 0 = inactive, 1 = name, 2 = org & partner type, 3 = interest area
-      let collabData = { name: '', org: '', area: '' };
+      function toggleChat(forceState) {
+        const isHidden = panel.classList.contains('hidden');
+        const shouldOpen = typeof forceState === 'boolean' ? forceState : isHidden;
 
-      function appendMessage(sender, htmlContent) {
-        const wrapper = document.createElement('div');
-        wrapper.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
-
-        const bubble = document.createElement('div');
-        if (sender === 'user') {
-          bubble.className = 'max-w-[82%] bg-kuGreen text-white px-3.5 py-2.5 rounded-2xl rounded-br-xs leading-relaxed shadow-xs';
-          bubble.textContent = htmlContent;
+        if (shouldOpen) {
+          panel.classList.remove('hidden');
+          panel.classList.add('flex');
+          if (messagesContainer.children.length === 0) {
+            appendBotMessage(
+              `<p class="font-semibold text-kuGreen mb-1">Welcome to CGH-KU!</p>
+               <p>Ask me anything about the <strong>Center for Global Health at Kenyatta University</strong>—our core pillars, POCUS &amp; AI projects, training programs, or how to partner with us.</p>`
+            );
+          }
+          setTimeout(() => chatInput.focus(), 100);
         } else {
-          bubble.className = 'max-w-[90%] bg-white text-stone-800 border border-stone-200/90 px-3.5 py-2.5 rounded-2xl rounded-bl-xs leading-relaxed shadow-xs space-y-1.5';
-          bubble.innerHTML = htmlContent;
+          panel.classList.add('hidden');
+          panel.classList.remove('flex');
         }
+      }
 
+      function appendUserMessage(text) {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'flex justify-end';
+        const bubble = document.createElement('div');
+        bubble.className = 'bg-kuGreen text-white px-3.5 py-2.5 rounded-2xl rounded-br-sm max-w-[85%] leading-relaxed shadow-xs';
+        bubble.textContent = text;
         wrapper.appendChild(bubble);
-        messagesEl.appendChild(wrapper);
-        messagesEl.scrollTop = messagesEl.scrollHeight;
+        messagesContainer.appendChild(wrapper);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
       }
 
-      function startCollabIntake() {
-        collabStep = 1;
-        collabData = { name: '', org: '', area: '' };
-        appendMessage(
-          'bot',
-          `<p class="font-bold text-kuGreen">Partner &amp; Collaborate with CGH-KU</p>
-           <p>Our partnership pathway moves from: <em>Expression of Interest → Exploratory Meeting with the Co-Directors → Joint Concept Note → MoU / Agreement → Joint Project Launch</em>.</p>
-           <p class="pt-1"><a href="${GOOGLE_FORM_URL}" target="_blank" rel="noopener noreferrer" class="inline-block bg-kuAmber text-white font-semibold px-3 py-1.5 rounded-md text-[11px] hover:bg-kuAmber-hover transition">Open Official Google Form ↗</a></p>
-           <p class="pt-1 text-stone-600">Or I can prepare your inquiry right here! First: <strong>What is your full name?</strong> (Type "cancel" anytime to exit)</p>`
-        );
+      function appendBotMessage(htmlContent) {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'flex justify-start';
+        const bubble = document.createElement('div');
+        bubble.className = 'bg-white text-stone-800 border border-stone-200/90 px-3.5 py-2.5 rounded-2xl rounded-bl-sm max-w-[90%] leading-relaxed shadow-xs';
+        bubble.innerHTML = htmlContent;
+        wrapper.appendChild(bubble);
+        messagesContainer.appendChild(wrapper);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
       }
 
-      function handleCollabStep(userText) {
-        if (userText.toLowerCase() === 'cancel') {
-          collabStep = 0;
-          appendMessage('bot', 'Collaboration intake cancelled. Feel free to ask about our Co-Directors, projects, training tracks, or 2026–2031 roadmap!');
-          return;
+      function resolveQuery(query) {
+        const normalized = query.toLowerCase().trim();
+        for (const key of Object.keys(knowledgeBase)) {
+          const entry = knowledgeBase[key];
+          if (entry.keywords.some(kw => normalized.includes(kw))) {
+            return entry.response;
+          }
         }
-
-        if (collabStep === 1) {
-          collabData.name = userText;
-          collabStep = 2;
-          appendMessage(
-            'bot',
-            `Thank you, <strong>${collabData.name}</strong>. What <strong>organization, university, hospital, county, or agency</strong> are you with?`
-          );
-          return;
-        }
-
-        if (collabStep === 2) {
-          collabData.org = userText;
-          collabStep = 3;
-          appendMessage(
-            'bot',
-            `Got it (<strong>${collabData.org}</strong>). Which area would you like to collaborate in?<br/>
-             <span class="text-stone-600">• <strong>Research:</strong> NCDs, MNCH, Infectious Diseases, or AI &amp; Digital Health<br/>• <strong>Innovation:</strong> POCUS, AI-assisted diagnostics, or device evaluation<br/>• <strong>Training:</strong> POCUS workshops, research mentorship, or county workforce strengthening</span>`
-          );
-          return;
-        }
-
-        if (collabStep === 3) {
-          collabData.area = userText;
-          collabStep = 0;
-          const subject = encodeURIComponent(`CGH-KU Collaboration Inquiry: ${collabData.org} (${collabData.name})`);
-          const body = encodeURIComponent(
-            `Dear Co-Directors Dr. Titus Kahiga and Alphonce Oyugi,\n` +
-            `Center for Global Health, Kenyatta University\n\n` +
-            `Name: ${collabData.name}\n` +
-            `Organization: ${collabData.org}\n` +
-            `Proposed Collaboration Area: ${collabData.area}\n\n` +
-            `We would like to request an exploratory meeting to discuss potential collaboration.`
-          );
-
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Collaboration Summary Ready!</p>
-             <p class="text-xs text-stone-600"><strong>Name:</strong> ${collabData.name}<br/><strong>Organization:</strong> ${collabData.org}<br/><strong>Focus:</strong> ${collabData.area}</p>
-             <div class="pt-2 flex flex-wrap gap-1.5">
-               <a href="${GOOGLE_FORM_URL}" target="_blank" rel="noopener noreferrer" class="inline-block bg-kuAmber text-white font-semibold px-3 py-1.5 rounded-md text-[11px] hover:bg-kuAmber-hover transition">Submit via Google Form ↗</a>
-               <a href="mailto:${CENTER_EMAIL}?subject=${subject}&body=${body}" class="inline-block bg-kuGreen text-white font-semibold px-3 py-1.5 rounded-md text-[11px] hover:bg-kuGreen-dark transition">Email Co-Directors ✉</a>
-             </div>`
-          );
-        }
+        return `
+          <p class="mb-1.5">Thank you for your interest in the <strong>Center for Global Health at Kenyatta University</strong>.</p>
+          <p class="mb-2">You can explore our <strong>Core Pillars</strong> (NCDs, Maternal &amp; Child Health, Infectious Diseases, AI &amp; Digital Health), <strong>Current Projects</strong> (POCUS, AI Obstetric Ultrasound, Youth HIV Trauma Counselling), or register a partnership inquiry directly:</p>
+          <a href="${FORM_URL}" target="_blank" rel="noopener noreferrer" class="inline-block text-kuGreen font-semibold underline hover:text-kuAmber-hover">
+            Register Collaboration Interest →
+          </a>
+        `;
       }
 
-      function getBotResponse(rawInput) {
-        const q = rawInput.toLowerCase();
+      toggleBtn.addEventListener('click', () => toggleChat());
+      closeBtn.addEventListener('click', () => toggleChat(false));
 
-        // Active Collaboration Intake Flow
-        if (collabStep > 0) {
-          handleCollabStep(rawInput);
-          return;
-        }
-
-        // 1. Collaboration / Form / Partnering
-        if (q.includes('form') || q.includes('collaborat') || q.includes('partner') || q.includes('register') || q.includes('join') || q.includes('engage')) {
-          startCollabIntake();
-          return;
-        }
-
-        // 2. Leadership, Co-Directors & Governance
-        if (q.includes('leader') || q.includes('director') || q.includes('kahiga') || q.includes('titus') || q.includes('alphonce') || q.includes('oyugi') || q.includes('govern') || q.includes('board') || q.includes('who leads') || q.includes('team')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Leadership &amp; Governance</p>
-             <p>CGH-KU operates a co-directorship model combining academic/clinical depth with programme development and partnerships:</p>
-             <p><strong>• Dr. Titus Kahiga, PhD (Co-Director):</strong> Faculty member and Chair in Kenyatta University's Department of Pharmacology &amp; Clinical Pharmacy. Leads scientific direction, research quality, academic integration with KU schools &amp; KUTRRH, ethics oversight, and faculty/postgraduate mentorship.</p>
-             <p><strong>• Alphonce Oyugi (Co-Director):</strong> Co-leads strategy, programme development, partnerships, resource mobilisation, operations, and digital presence across the POCUS, AI-ultrasound, and youth mental health portfolios.</p>
-             <p><strong>Governance Structure (Proposed):</strong> Supported by a 5–7 member Advisory Board, a Scientific &amp; Ethics Committee, 4 Thematic Leads, a Secretariat, and a Community Advisory Group.</p>`
-          );
-          return;
-        }
-
-        // 3. Institutional Context: Kenyatta University & KUTRRH
-        if (q.includes('kutrrh') || q.includes('hospital') || q.includes('campus') || q.includes('kahawa') || q.includes('institution') || q.includes('university')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Institutional Context: KU &amp; KUTRRH</p>
-             <p><strong>Kenyatta University (KU):</strong> Located in Kahawa, Nairobi, KU is one of Kenya's largest public universities, training doctors, nurses, pharmacists, and public health professionals.</p>
-             <p><strong>KUTRRH Anchor:</strong> The Center leverages the <strong>Kenyatta University Teaching, Referral and Research Hospital (KUTRRH)</strong>—a 650-bed national referral hospital on a 100-acre site on the Nairobi Northern Bypass (opened Oct 2019)—providing clinical research sites, referral pathways, and specialist mentors.</p>`
-          );
-          return;
-        }
-
-        // 4. Background, Rationale & Kenya Health Statistics ("Why CGH-KU?")
-        if (q.includes('stat') || q.includes('rationale') || q.includes('why') || q.includes('mortality') || q.includes('burden') || q.includes('problem') || q.includes('kdhs') || q.includes('death')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Background &amp; Rationale (Kenya Health Data)</p>
-             <p>CGH-KU addresses Kenya's double burden of communicable and noncommunicable conditions:</p>
-             <p><strong>• Maternal &amp; Newborn Mortality:</strong> Maternal mortality is ~<strong>355 per 100,000 live births</strong> (~5,000 deaths/year, KDHS 2022) vs. Kenya's 2028 target of ≤140 and the SDG target of &lt;70. Neonatal mortality is ~<strong>21 per 1,000</strong>.</p>
-             <p><strong>• Diagnostic Bottleneck:</strong> Fewer than <strong>5% of pregnant women</strong> in low-resource Kenyan settings are estimated to receive an obstetric ultrasound.</p>
-             <p><strong>• Rising NCDs:</strong> Accounted for <strong>61.7% of recorded hospital deaths</strong> in 2024 (KNBS Vital Statistics Report, up from 52.4%) and ~39% of all deaths.</p>
-             <p><strong>• HIV in Youth:</strong> ~1.3M Kenyans live with HIV (~3% prevalence). Of 19,991 new infections in 2024, <strong>32% occurred in youth aged 10–24</strong>, and mother-to-child transmission stood at 9.3%.</p>`
-          );
-          return;
-        }
-
-        // 5. Vision, Mission, Core Values & Strategic Objectives
-        if (q.includes('vision') || q.includes('mission') || q.includes('value') || q.includes('strategic') || q.includes('objective') || q.includes('goal')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Vision, Mission &amp; Strategic Objectives (2026–2031)</p>
-             <p><strong>Vision (Proposed):</strong> Healthy mothers, children and communities in Kenya and the region, served by health systems that are evidence-driven, technology-enabled and equitable.</p>
-             <p><strong>Mission (Proposed):</strong> To generate locally relevant evidence, adapt and scale accessible health innovations, and build a skilled health workforce in partnership with communities, providers, policymakers, and global collaborators.</p>
-             <p><strong>Core Values:</strong> Equity, Scientific Integrity, Ethics &amp; Respect, Partnership, Local Ownership, Sustainability, and Innovation.</p>
-             <p><strong>6 Strategic Objectives:</strong> (SO1) Generate policy-relevant evidence; (SO2) Evaluate &amp; scale innovations; (SO3) Strengthen the health workforce; (SO4) Inform policy &amp; practice; (SO5) Build durable partnerships; (SO6) Ensure institutional sustainability.</p>`
-          );
-          return;
-        }
-
-        // 6. Specific Project 1: MedMissions / POCUS
-        if (q.includes('medmission') || (q.includes('pocus') && !q.includes('track'))) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Project 1: Point-of-Care Ultrasound (POCUS)</p>
-             <p><strong>Thematic Area:</strong> Maternal &amp; Newborn Health (MedMissions Initiative).</p>
-             <p><strong>Objectives:</strong> Train frontline clinicians and nurse-midwives in focused obstetric and clinical ultrasound; build diagnostic capacity in facilities without sonographers/radiologists; establish post-training mentorship and quality assurance.</p>
-             <p><strong>Expected Impact:</strong> Earlier detection of placental problems, malpresentation, multiple pregnancy, and growth restriction, leading to timely referrals.</p>`
-          );
-          return;
-        }
-
-        // 7. Specific Project 2: Pre-eclampsia / AI Obstetric Ultrasound
-        if (q.includes('eclampsia') || q.includes('obstetric')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Project 2: AI-Assisted Obstetric Ultrasound</p>
-             <p><strong>Thematic Area:</strong> AI &amp; Digital Health (Nairobi Study).</p>
-             <p><strong>Objectives:</strong> Assess how well AI-enabled ultrasound identifies women at risk of pre-eclampsia; examine feasibility and acceptability for providers and patients in Nairobi facilities; generate evidence on extending specialist-level screening to non-specialists.</p>`
-          );
-          return;
-        }
-
-        // 8. Specific Project 3: BRIGHT Grant / HIV / Trauma Counselling / Kiambu
-        if (q.includes('bright') || q.includes('hiv') || q.includes('trauma') || q.includes('kiambu') || q.includes('youth') || q.includes('counselling') || q.includes('mental')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Project 3: Trauma Counselling for Youth Living with HIV</p>
-             <p><strong>Thematic Area:</strong> Infectious Diseases (BRIGHT Grant Pilot, Kiambu County).</p>
-             <p><strong>Objectives:</strong> Test the feasibility and acceptability of a brief trauma-focused psychological intervention for young people living with HIV; explore effects on mental health and HIV care adherence; lay groundwork for a larger trial and routine integration.</p>`
-          );
-          return;
-        }
-
-        // 9. All Current Projects Overview
-        if (q.includes('project') || q.includes('portfolio')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Current Project Portfolio</p>
-             <p><strong>1. Point-of-Care Ultrasound (MNCH):</strong> MedMissions initiative training frontline clinicians &amp; midwives in focused ultrasound in low-resource settings.</p>
-             <p><strong>2. AI-Assisted Obstetric Ultrasound (AI &amp; Digital Health):</strong> Nairobi study evaluating AI-enabled ultrasound for early screening and diagnosis of pre-eclampsia.</p>
-             <p><strong>3. Trauma Counselling for Youth Living with HIV (Infectious Diseases):</strong> BRIGHT Grant pilot in Kiambu County testing a brief psychological intervention to improve mental health and ART adherence.</p>`
-          );
-          return;
-        }
-
-        // 10. Training Tracks & Capacity Building (Section 10)
-        if (q.includes('train') || q.includes('track') || q.includes('course') || q.includes('cpd') || q.includes('workshop') || q.includes('mentor') || q.includes('capacity')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Training &amp; Capacity Building (4 Tracks)</p>
-             <p><strong>• Track A (POCUS):</strong> For nurses, midwives, clinical &amp; medical officers. Covers fetal viability, gestational age, placental location, presentation, multiple pregnancy, and FAST scanning via hands-on workshops &amp; tele-mentorship.</p>
-             <p><strong>• Track B (AI &amp; Digital Health):</strong> Short courses on AI fundamentals, tool evaluation, data protection, and responsible clinical AI.</p>
-             <p><strong>• Track C (Research Methods &amp; Mentorship):</strong> Study design, implementation science, biostatistics, ethics, and grant writing for early-career researchers &amp; students.</p>
-             <p><strong>• Track D (Health Workforce Strengthening):</strong> Co-designed county workshops on MNCH emergency readiness, NCD screening, and psychosocial support.</p>
-             <p class="text-[11px] text-stone-600">Includes competency logbooks, CPD accreditation pursuit, train-the-trainer cascades, and 3-, 6-, and 12-month skills retention tracking.</p>`
-          );
-          return;
-        }
-
-        // 11. Core Pillars & Thematic Research Areas (Section 7)
-        if (q.includes('pillar') || q.includes('thematic') || q.includes('area') || q.includes('research') || q.includes('ncd') || q.includes('noncommunicable') || q.includes('innovation')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Core Pillars &amp; Thematic Areas</p>
-             <p><strong>Pillar I — Research (4 Thematic Areas):</strong><br/>1. <em>Noncommunicable diseases</em> (hypertension, diabetes, NCDs in pregnancy)<br/>2. <em>Maternal, newborn &amp; child health</em> (pre-eclampsia, antenatal POCUS, newborn outcomes)<br/>3. <em>Infectious diseases</em> (youth HIV mental health/adherence, PMTCT, integrated HIV/TB/NCD care)<br/>4. <em>AI &amp; digital health</em> (AI ultrasound validation, decision support, responsible AI)</p>
-             <p><strong>Pillar II — Innovation:</strong> POCUS, AI-assisted diagnostics, and context-appropriate digital tools moving through a 5-stage pathway (needs assessment → workflow adaptation → feasibility/accuracy testing → scale implementation → policy adoption).</p>
-             <p><strong>Pillar III — Training &amp; Capacity Building:</strong> 4 structured tracks equipping frontline workers and researchers.</p>`
-          );
-          return;
-        }
-
-        // 12. Ethics, NACOSTI & Data Governance (Section 12)
-        if (q.includes('ethic') || q.includes('nacosti') || q.includes('data') || q.includes('privacy') || q.includes('consent') || q.includes('protection')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Research Ethics &amp; Data Governance</p>
-             <p><strong>• Ethical Approval:</strong> Accredited Kenyan IRB approval and <strong>NACOSTI</strong> research licensing prior to study launch.</p>
-             <p><strong>• Data Protection:</strong> Strict compliance with <strong>Kenya's Data Protection Act (2019)</strong>, including de-identification, encryption, role-based access, and Kenyan data sovereignty.</p>
-             <p><strong>• Responsible AI &amp; Safeguarding:</strong> Local population validation, bias monitoring, human-in-the-loop clinical oversight, adolescent assent/consent safeguards, and distress referral pathways.</p>`
-          );
-          return;
-        }
-
-        // 13. Roadmap (2026-2031), M&E Targets & Sustainability (Sections 13-15)
-        if (q.includes('roadmap') || q.includes('target') || q.includes('milestone') || q.includes('2026') || q.includes('2031') || q.includes('sustain') || q.includes('funding') || q.includes('impact')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">2026–2031 Roadmap &amp; 5-Year Targets</p>
-             <p><strong>• Phase 1 — Establish (Year 1, 2026–27):</strong> Formalise governance, complete current pilots, launch first POCUS training cohorts.</p>
-             <p><strong>• Phase 2 — Consolidate (Years 2–3, 2027–29):</strong> Expand to more counties, accredit POCUS CPD course, publish findings, grow NCD portfolio.</p>
-             <p><strong>• Phase 3 — Scale (Years 4–5, 2029–31):</strong> National MoH/county policy adoption and regional training hub.</p>
-             <p><strong>Proposed 5-Year M&amp;E Targets:</strong> 500+ health workers trained in POCUS (≥80% 12-month skill retention), 100+ researchers mentored, 50+ facilities using Center innovations, 25+ peer-reviewed publications, 15+ formal partnerships, and 10+ policy briefs.</p>`
-          );
-          return;
-        }
-
-        // 14. About the Center / General Overview
-        if (q.includes('about') || q.includes('who are you') || q.includes('center') || q.includes('cgh') || q.includes('distinctive')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">About CGH-KU</p>
-             <p>The <strong>Center for Global Health at Kenyatta University (CGH-KU)</strong> in Nairobi, Kenya is a hub for collaborative health research, clinical innovation, and workforce training co-led by <strong>Dr. Titus Kahiga, PhD</strong> and <strong>Alphonce Oyugi</strong>.</p>
-             <p><strong>What makes us distinctive:</strong> We unite evidence generation, context-fit technology (handheld POCUS &amp; AI), whole-person physical/mental health, and university/KUTRRH anchoring under one roof.</p>`
-          );
-          return;
-        }
-
-        // 15. Contact Information
-        if (q.includes('contact') || q.includes('email') || q.includes('reach') || q.includes('location') || q.includes('where') || q.includes('website')) {
-          appendMessage(
-            'bot',
-            `<p class="font-bold text-kuGreen">Contact &amp; Engagement</p>
-             <p><strong>Co-Directors:</strong> Dr. Titus Kahiga, PhD &amp; Alphonce Oyugi</p>
-             <p><strong>Location:</strong> Kenyatta University, Kahawa, Nairobi, Kenya</p>
-             <p><strong>Email:</strong> <a href="mailto:${CENTER_EMAIL}" class="underline text-kuGreen font-semibold">${CENTER_EMAIL}</a></p>
-             <p><strong>Collaboration Form:</strong> <a href="${GOOGLE_FORM_URL}" target="_blank" rel="noopener noreferrer" class="underline text-kuAmber font-semibold">Register Interest ↗</a></p>`
-          );
-          return;
-        }
-
-        // Fallback Menu with comprehensive prompts
-        appendMessage(
-          'bot',
-          `<p>You can ask me about:</p>
-           <p>• <strong>Leadership &amp; Governance</strong> (Co-Directors Dr. Titus Kahiga &amp; Alphonce Oyugi)<br/>• <strong>Core Pillars &amp; Projects</strong> (MedMissions POCUS, AI Pre-eclampsia study, BRIGHT HIV pilot)<br/>• <strong>Training Tracks (A–D)</strong> &amp; <strong>KUTRRH Context</strong><br/>• <strong>Kenya Health Rationale</strong> (MMR 355, NCDs 61.7%, Youth HIV)<br/>• <strong>2026–2031 Roadmap, Ethics &amp; Collaboration Form</strong></p>`
-        );
-      }
-
-      // Toggle Open / Close
-      toggleBtn.addEventListener('click', () => {
-        panel.classList.toggle('hidden');
-        panel.classList.toggle('flex');
-        if (!panel.classList.contains('hidden')) {
-          input.focus();
-        }
-      });
-
-      closeBtn.addEventListener('click', () => {
-        panel.classList.add('hidden');
-        panel.classList.remove('flex');
-      });
-
-      // Handle Form Submit
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const text = input.value.trim();
-        if (!text) return;
-        appendMessage('user', text);
-        input.value = '';
-        setTimeout(() => getBotResponse(text), 200);
-      });
-
-      // Handle Starter Chips
-      chips.forEach((chip) => {
+      chips.forEach(chip => {
         chip.addEventListener('click', () => {
           const topic = chip.getAttribute('data-topic');
           const label = chip.textContent.trim();
-          collabStep = 0; // Reset form flow if a chip is clicked
-          appendMessage('user', label);
-          setTimeout(() => getBotResponse(topic), 180);
+          appendUserMessage(label);
+          const reply = knowledgeBase[topic] ? knowledgeBase[topic].response : resolveQuery(label);
+          setTimeout(() => appendBotMessage(reply), 180);
         });
+      });
+
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = chatInput.value.trim();
+        if (!text) return;
+        appendUserMessage(text);
+        chatInput.value = '';
+        const reply = resolveQuery(text);
+        setTimeout(() => appendBotMessage(reply), 200);
       });
     })();
   </script>
